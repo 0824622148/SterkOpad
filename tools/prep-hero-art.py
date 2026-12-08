@@ -135,6 +135,14 @@ MANIFEST = [
     # Also a finished cover, and one the fill would gut: the car and lettering
     # float on an unbroken cream field that runs to all four edges, so a keyed
     # pass would take the field, the credit line and the advisory strip with it.
+    # Pre-release single (out 14 Dec 2026). Cover pulled from the ditto.fm
+    # pre-save page, which only serves it at 600x600 - swap in the label's
+    # full-size master if they send one and re-run.
+    {
+        "slug": "the-bigger-they-are",
+        "art":  "Wazza OGee - The Bigger They Are Cover.jpeg",
+        "flat": True,
+    },
     {
         "slug": "drop-top",
         "art":  "Wazza OGee - Drop Top (feat. Xanny Pxxl) Cover.jpeg",

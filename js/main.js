@@ -12,6 +12,7 @@
  * 7. Smooth scroll for anchor links
  * 8. Hero release carousel (homepage)
  * 9. Picker dialogs (e.g. Apple Music artist picker)
+ * 10. Pre-release labels (any page)
  */
 
 (function () {
@@ -456,6 +457,26 @@
 
     radios.forEach(function (radio) { radio.addEventListener('change', update); });
     update();
+  });
+
+  /* ============================================================
+     10. PRE-RELEASE LABELS
+     Anything inside an element with data-release-date="YYYY-MM-DD" that
+     carries data-prerelease-text shows that text until the release day
+     (local midnight), then keeps its normal markup text. So a "Pre-Save
+     Now" button becomes "Listen Now" on the day without a redeploy.
+     ============================================================ */
+  document.querySelectorAll('[data-release-date]').forEach(function (scope) {
+    var parts = scope.getAttribute('data-release-date').split('-').map(Number);
+    var release = new Date(parts[0], parts[1] - 1, parts[2]);
+    if (isNaN(release) || new Date() >= release) return;
+
+    scope.querySelectorAll('[data-prerelease-text]').forEach(function (el) {
+      el.textContent = el.getAttribute('data-prerelease-text');
+    });
+    scope.querySelectorAll('[data-prerelease-label]').forEach(function (el) {
+      el.setAttribute('aria-label', el.getAttribute('data-prerelease-label'));
+    });
   });
 
 })();

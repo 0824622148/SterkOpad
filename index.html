@@ -82,17 +82,49 @@
 
     <div class="hero-carousel__viewport">
 
-      <!-- Slide 1 — Drop Top -->
+      <!-- Slide 1 — The Bigger They Are (pre-release)
+           Out 14 Dec 2026. Until then the button reads "Pre-Save" and the
+           format line counts down to release; js/main.js swaps both to the
+           standard "Listen Now" / "Single" on the day, so nothing needs
+           editing after launch. The ditto.fm link stays the same either way. -->
       <article class="hero-slide is-active" data-index="0"
-               aria-roledescription="slide" aria-label="1 of 11">
+               aria-roledescription="slide" aria-label="1 of 12"
+               data-release-date="2026-12-14">
         <div class="hero-slide__bg">
-          <img src="images/hero/drop-top-bg.webp" alt="" aria-hidden="true"
+          <img src="images/hero/the-bigger-they-are-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" fetchpriority="high" />
         </div>
         <div class="hero-slide__inner">
           <div class="hero-slide__copy">
+            <p class="hero-slide__credit">Wazza OGee</p>
+            <h1 class="hero-slide__title"><span>The Bigger They Are</span></h1>
+            <p class="hero-slide__format" data-prerelease-text="New Single &middot; Out 14 Dec">Single</p>
+            <div class="hero-slide__cta">
+              <a href="https://ditto.fm/the-bigger-they-are" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <span data-prerelease-text="Pre-Save Now">Listen Now</span>
+              </a>
+            </div>
+          </div>
+          <div class="hero-slide__art">
+            <img class="hero-slide__art-img hero-slide__art-img--flat" src="images/hero/the-bigger-they-are-art.webp"
+                 alt="The Bigger They Are by Wazza OGee — cover art"
+                 width="600" height="600" fetchpriority="high" />
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 2 — Drop Top -->
+      <article class="hero-slide" data-index="1" aria-hidden="true"
+               aria-roledescription="slide" aria-label="2 of 12">
+        <div class="hero-slide__bg">
+          <img src="images/hero/drop-top-bg.webp" alt="" aria-hidden="true"
+               width="1920" height="1080" loading="lazy" />
+        </div>
+        <div class="hero-slide__inner">
+          <div class="hero-slide__copy">
             <p class="hero-slide__credit">Wazza OGee feat. Xanny Pxxl</p>
-            <h1 class="hero-slide__title"><span>Drop Top</span></h1>
+            <h2 class="hero-slide__title"><span>Drop Top</span></h2>
             <p class="hero-slide__format">Single</p>
             <div class="hero-slide__cta">
               <a href="https://ditto.fm/drop-top-wazza-ogee" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">
@@ -104,14 +136,14 @@
           <div class="hero-slide__art">
             <img class="hero-slide__art-img hero-slide__art-img--flat" src="images/hero/drop-top-art.webp"
                  alt="Drop Top by Wazza OGee feat. Xanny Pxxl — cover art"
-                 width="1100" height="1100" fetchpriority="high" />
+                 width="1100" height="1100" loading="lazy" />
           </div>
         </div>
       </article>
 
-      <!-- Slide 2 — Main Ou -->
-      <article class="hero-slide" data-index="1" aria-hidden="true"
-               aria-roledescription="slide" aria-label="2 of 11">
+      <!-- Slide 3 — Main Ou -->
+      <article class="hero-slide" data-index="2" aria-hidden="true"
+               aria-roledescription="slide" aria-label="3 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/main-ou-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" loading="lazy" />
@@ -136,9 +168,9 @@
         </div>
       </article>
 
-      <!-- Slide 3 — Cadillac -->
-      <article class="hero-slide" data-index="2" aria-hidden="true"
-               aria-roledescription="slide" aria-label="3 of 11">
+      <!-- Slide 4 — Cadillac -->
+      <article class="hero-slide" data-index="3" aria-hidden="true"
+               aria-roledescription="slide" aria-label="4 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/cadillac-bg.webp" alt="" aria-hidden="true"
                width="1672" height="941" loading="lazy" />
@@ -163,9 +195,9 @@
         </div>
       </article>
 
-      <!-- Slide 4 — 2001 -->
-      <article class="hero-slide" data-index="3" aria-hidden="true"
-               aria-roledescription="slide" aria-label="4 of 11">
+      <!-- Slide 5 — 2001 -->
+      <article class="hero-slide" data-index="4" aria-hidden="true"
+               aria-roledescription="slide" aria-label="5 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/2001-bg.webp" alt="" aria-hidden="true"
                width="1672" height="941" loading="lazy" />
@@ -190,9 +222,9 @@
         </div>
       </article>
 
-      <!-- Slide 5 — Secret Location -->
-      <article class="hero-slide" data-index="4" aria-hidden="true"
-               aria-roledescription="slide" aria-label="5 of 11">
+      <!-- Slide 6 — Secret Location -->
+      <article class="hero-slide" data-index="5" aria-hidden="true"
+               aria-roledescription="slide" aria-label="6 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/secret-location-bg.webp" alt="" aria-hidden="true"
                width="1672" height="941" loading="lazy" />
@@ -217,9 +249,9 @@
         </div>
       </article>
 
-      <!-- Slide 6 — 1 Two 8 -->
-      <article class="hero-slide" data-index="5" aria-hidden="true"
-               aria-roledescription="slide" aria-label="6 of 11">
+      <!-- Slide 7 — 1 Two 8 -->
+      <article class="hero-slide" data-index="6" aria-hidden="true"
+               aria-roledescription="slide" aria-label="7 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/1-two-8-bg.webp" alt="" aria-hidden="true"
                width="1672" height="941" loading="lazy" />
@@ -244,9 +276,9 @@
         </div>
       </article>
 
-      <!-- Slide 7 — Kroon Kyk En Mooi Lyk -->
-      <article class="hero-slide" data-index="6" aria-hidden="true"
-               aria-roledescription="slide" aria-label="7 of 11">
+      <!-- Slide 8 — Kroon Kyk En Mooi Lyk -->
+      <article class="hero-slide" data-index="7" aria-hidden="true"
+               aria-roledescription="slide" aria-label="8 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/kroon-kyk-bg.webp" alt="" aria-hidden="true"
                width="1672" height="941" loading="lazy" />
@@ -271,9 +303,9 @@
         </div>
       </article>
 
-      <!-- Slide 8 — Smokin N Drinkin -->
-      <article class="hero-slide" data-index="7" aria-hidden="true"
-               aria-roledescription="slide" aria-label="8 of 11">
+      <!-- Slide 9 — Smokin N Drinkin -->
+      <article class="hero-slide" data-index="8" aria-hidden="true"
+               aria-roledescription="slide" aria-label="9 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/smokin-n-drinkin-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" loading="lazy" />
@@ -298,9 +330,9 @@
         </div>
       </article>
 
-      <!-- Slide 9 — Aan Die Brand -->
-      <article class="hero-slide" data-index="8" aria-hidden="true"
-               aria-roledescription="slide" aria-label="9 of 11">
+      <!-- Slide 10 — Aan Die Brand -->
+      <article class="hero-slide" data-index="9" aria-hidden="true"
+               aria-roledescription="slide" aria-label="10 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/aan-die-brand-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" loading="lazy" />
@@ -325,9 +357,9 @@
         </div>
       </article>
 
-      <!-- Slide 10 — Dope Scale -->
-      <article class="hero-slide" data-index="9" aria-hidden="true"
-               aria-roledescription="slide" aria-label="10 of 11">
+      <!-- Slide 11 — Dope Scale -->
+      <article class="hero-slide" data-index="10" aria-hidden="true"
+               aria-roledescription="slide" aria-label="11 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/dope-scale-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" loading="lazy" />
@@ -352,9 +384,9 @@
         </div>
       </article>
 
-      <!-- Slide 11 — Long Road -->
-      <article class="hero-slide" data-index="10" aria-hidden="true"
-               aria-roledescription="slide" aria-label="11 of 11">
+      <!-- Slide 12 — Long Road -->
+      <article class="hero-slide" data-index="11" aria-hidden="true"
+               aria-roledescription="slide" aria-label="12 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/long-road-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" loading="lazy" />
@@ -392,7 +424,8 @@
     </button>
 
     <div class="hero-carousel__dots" role="tablist" aria-label="Choose a release">
-      <button type="button" role="tab" aria-label="Drop Top" aria-selected="true"></button>
+      <button type="button" role="tab" aria-label="The Bigger They Are" aria-selected="true"></button>
+      <button type="button" role="tab" aria-label="Drop Top" aria-selected="false"></button>
       <button type="button" role="tab" aria-label="Main Ou" aria-selected="false"></button>
       <button type="button" role="tab" aria-label="Cadillac" aria-selected="false"></button>
       <button type="button" role="tab" aria-label="2001" aria-selected="false"></button>
@@ -504,6 +537,23 @@
       </div>
 
       <div class="releases-grid animate-in animate-in--delay-1">
+
+        <!-- Pre-release: the card label and aria-label flip from "Pre-save" to
+             "Listen" on 14 Dec 2026 via data-release-date (js/main.js, section 10). -->
+        <article class="release-card" data-release-date="2026-12-14">
+          <a class="release-card__link" href="https://ditto.fm/the-bigger-they-are" target="_blank" rel="noopener noreferrer" aria-label="Listen to The Bigger They Are" data-prerelease-label="Pre-save The Bigger They Are, out 14 December">
+            <div class="release-card__cover">
+              <img src="images/releases/the-bigger-they-are.webp" alt="The Bigger They Are — Wazza OGee" width="300" height="300" loading="lazy" />
+              <div class="release-card__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+            <div class="release-card__body">
+              <p class="release-card__title">The Bigger They Are</p>
+              <p class="release-card__artist" data-prerelease-text="Wazza OGee · Out 14 Dec">Wazza OGee</p>
+            </div>
+          </a>
+        </article>
 
         <article class="release-card">
           <a class="release-card__link" href="https://open.spotify.com/album/37Un8wgXhRfjiP5TN1AtzZ" target="_blank" rel="noopener noreferrer" aria-label="Listen to Drop Top on Spotify">
