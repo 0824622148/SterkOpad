@@ -18,7 +18,7 @@ frame is fetched when somebody actually clicks one.
 
 SELECTION
 ---------
-The source folder holds 81 frames and 56 are used, chosen for spread as much as
+The source folder holds 105 frames and 67 are used, chosen for spread as much as
 quality — the raw set is heavily weighted to one performer on the mic at one
 night event, and fifty of those in a row would read as a contact sheet rather
 than a gallery. `sheet` is the frame's number in that original set, kept so a
@@ -33,6 +33,11 @@ and joggers against a grey wall. All six are used. They are six frames of the
 same pose and the same light, so they are the one place in the set where the
 spread rule is stretched — worth watching if the gallery grows again.
 
+Frames 82-105 are the December 2026 night show, on stage in branded tees. 11
+of the 24 are used. Dropped: 87-89 and 92 (lens flare or blown stage light, or
+a near-repeat of 91), 82 and 85 (same burst as 84), 94, 95 and 98 (repeats of
+the duo shots kept), 101 (cluttered) and 105 (a near-repeat of 102).
+
 The sort that produces `sheet` is alphabetical over the source filenames, and
 the WhatsApp names carry the date, so a later drop lands after the existing
 frames and the numbers above it stay put. A drop dated *earlier* than the ones
@@ -44,7 +49,7 @@ ORDER
 daylight shoot opens, then colour and monochrome alternate down the grid so the
 night-event run is broken up rather than stacked.
 
-The six frames of the indoor sitting go in at 7, 16, 25, 32, 41 and 48 for the
+The six frames of the indoor sitting go in at 9, 20, 31, 40, 49 and 58 for the
 same reason. The gaps are deliberately uneven. `.gallery-grid` is
 
     repeat(auto-fill, minmax(280px, 1fr))
@@ -54,6 +59,12 @@ on a wide desktop — and a constant gap of ten would have put all six in one
 column at five columns and again at two, i.e. a vertical stripe of the same
 man down the grid. These six sit on different rows, and never in the same
 column within three rows of each other, at every count from two to six.
+
+The December show is spread down the grid at 2, 8, 12, 18, 22, 28, 34, 39,
+50, 56 and 67 so the newest photos show from the top. These positions were
+searched for, not picked by hand: they keep the sitting's rule above intact,
+and the same rule holds for the solo shots of each show performer (84/91 in
+the black tee, 86/102/104 in the white tee and cap).
 
 Usage:  python tools/prep-gallery-photos.py
 """
@@ -122,66 +133,84 @@ FOCUS = {
     79: 0.04,
     80: 0.06,
     81: 0.04,
+
+    # Dec 2026 show. Close stage shots where the default cut clips the
+    # crown, the cap brim or the sunglasses off the top of the tile.
+    83: 0.10,
+    84: 0.14,
+    86: 0.18,
+    104: 0.10,
 }
 
 # (order in the grid, frame number in the source set, alt text)
 PHOTOS = [
-    (1,  1,  "SterkOpad artist in a branded tee outside a Johannesburg house"),
-    (2,  13, "SterkOpad artist in a branded hoodie against a stone wall"),
-    (3,  11, "SterkOpad artists together at an outdoor event"),
-    (4,  3,  "SterkOpad artist in a branded hoodie surrounded by greenery"),
-    (5,  61, "Black and white portrait of a SterkOpad artist in a Nike cap"),
-    (6,  15, "SterkOpad artists performing on stage"),
-    (7,  76, "SterkOpad artist in a branded black hoodie and joggers indoors"),
-    (8,  5,  "SterkOpad artist pointing to the logo on his hoodie"),
-    (9,  74, "SterkOpad artist in a Hela Hela tee against a painted wall"),
-    (10, 7,  "SterkOpad artist in a branded tee in a garden"),
-    (11, 68, "Black and white group shot of the SterkOpad crew"),
-    (12, 2,  "SterkOpad artist crouching beside a pool"),
-    (13, 27, "Black and white shot of an artist on the mic at night"),
-    (14, 63, "SterkOpad artists performing indoors with the crowd's hands up"),
-    (15, 6,  "SterkOpad artist holding open a branded hoodie"),
-    (16, 77, "SterkOpad artist in a branded hoodie against a grey studio wall"),
-    (17, 25, "Black and white shot of an artist performing at a night event"),
-    (18, 43, "Two SterkOpad artists outside a gated house"),
-    (19, 8,  "SterkOpad artist in a branded white tee"),
-    (20, 39, "An artist performing while a phone films him"),
-    (21, 19, "Three SterkOpad artists on stage together"),
-    (22, 31, "Black and white shot of an artist on the mic in a crowd"),
-    (23, 9,  "SterkOpad artist in branded white tee and joggers"),
-    (24, 58, "SterkOpad artists performing at an indoor session"),
-    (25, 78, "SterkOpad artist in a full branded SterkOpad tracksuit"),
-    (26, 10, "Black and white shot of an artist mid-verse"),
-    (27, 4,  "SterkOpad artist with one finger raised outdoors"),
-    (28, 71, "Black and white group shot of the crew outside"),
-    (29, 26, "Black and white shot of an artist on the mic holding a cup"),
-    (30, 67, "SterkOpad artist performing in a Nike hoodie"),
-    (31, 33, "Two artists sharing the mic at a night event"),
-    (32, 79, "SterkOpad artist in a branded hoodie with his hands clasped"),
-    (33, 16, "SterkOpad artists performing under a stage canopy"),
-    (34, 29, "Black and white shot of an artist in a bucket hat on the mic"),
-    (35, 73, "An artist at the console in a recording studio"),
-    (36, 21, "Wide shot of the SterkOpad crew on stage"),
-    (37, 34, "Black and white shot of an artist performing in a Nike sweater"),
-    (38, 30, "Two women in the crowd at a SterkOpad event"),
-    (39, 46, "Two SterkOpad artists performing together at night"),
-    (40, 12, "Black and white shot of an artist performing outdoors"),
-    (41, 80, "SterkOpad artist smiling in a branded hoodie and Nike beanie"),
-    (42, 65, "An indoor SterkOpad session filmed on a phone"),
-    (43, 28, "Black and white shot of an artist in sunglasses on the mic"),
-    (44, 72, "SterkOpad artist performing under green stage light"),
-    (45, 23, "Close black and white shot of an artist on the mic"),
-    (46, 69, "SterkOpad artist with his arm raised mid-performance"),
-    (47, 32, "Black and white shot of an artist beside a car at night"),
-    (48, 81, "Portrait of a SterkOpad artist in a branded hoodie and beanie"),
-    (49, 18, "Two SterkOpad artists on stage at an outdoor show"),
-    (50, 35, "Black and white shot of an artist in a bucket hat performing"),
-    (51, 56, "SterkOpad artist outside a house in a white tee"),
-    (52, 20, "Black and white shot of a performer facing the crowd"),
-    (53, 70, "The SterkOpad crew at an indoor session"),
-    (54, 24, "Two artists performing together under an umbrella at night"),
-    (55, 62, "Wide shot of a SterkOpad indoor performance"),
-    (56, 37, "Black and white shot of the crowd at a SterkOpad event"),
+    (1,   1,   "SterkOpad artist in a branded tee outside a Johannesburg house"),
+    (2,   84,  "SterkOpad artist on the mic in a branded black tee"),   # Dec 2026 show
+    (3,   13,  "SterkOpad artist in a branded hoodie against a stone wall"),
+    (4,   11,  "SterkOpad artists together at an outdoor event"),
+    (5,   3,   "SterkOpad artist in a branded hoodie surrounded by greenery"),
+    (6,   61,  "Black and white portrait of a SterkOpad artist in a Nike cap"),
+    (7,   15,  "SterkOpad artists performing on stage"),
+    (8,   86,  "SterkOpad artist in a white SterkOpad tee and cap on stage"),   # Dec 2026 show
+    (9,   76,  "SterkOpad artist in a branded black hoodie and joggers indoors"),
+    (10,  5,   "SterkOpad artist pointing to the logo on his hoodie"),
+    (11,  74,  "SterkOpad artist in a Hela Hela tee against a painted wall"),
+    (12,  90,  "Two SterkOpad artists performing on stage in branded tees"),   # Dec 2026 show
+    (13,  7,   "SterkOpad artist in a branded tee in a garden"),
+    (14,  68,  "Black and white group shot of the SterkOpad crew"),
+    (15,  2,   "SterkOpad artist crouching beside a pool"),
+    (16,  27,  "Black and white shot of an artist on the mic at night"),
+    (17,  63,  "SterkOpad artists performing indoors with the crowd's hands up"),
+    (18,  83,  "SterkOpad artist in sunglasses and a white SterkOpad tee"),   # Dec 2026 show
+    (19,  6,   "SterkOpad artist holding open a branded hoodie"),
+    (20,  77,  "SterkOpad artist in a branded hoodie against a grey studio wall"),
+    (21,  25,  "Black and white shot of an artist performing at a night event"),
+    (22,  97,  "Two SterkOpad artists crouched low mid-performance"),   # Dec 2026 show
+    (23,  43,  "Two SterkOpad artists outside a gated house"),
+    (24,  8,   "SterkOpad artist in a branded white tee"),
+    (25,  39,  "An artist performing while a phone films him"),
+    (26,  19,  "Three SterkOpad artists on stage together"),
+    (27,  31,  "Black and white shot of an artist on the mic in a crowd"),
+    (28,  91,  "SterkOpad artist on stage in a black SterkOpad tee"),   # Dec 2026 show
+    (29,  9,   "SterkOpad artist in branded white tee and joggers"),
+    (30,  58,  "SterkOpad artists performing at an indoor session"),
+    (31,  78,  "SterkOpad artist in a full branded SterkOpad tracksuit"),
+    (32,  10,  "Black and white shot of an artist mid-verse"),
+    (33,  4,   "SterkOpad artist with one finger raised outdoors"),
+    (34,  104, "Close shot of a SterkOpad artist on the mic in a cap"),   # Dec 2026 show
+    (35,  71,  "Black and white group shot of the crew outside"),
+    (36,  26,  "Black and white shot of an artist on the mic holding a cup"),
+    (37,  67,  "SterkOpad artist performing in a Nike hoodie"),
+    (38,  33,  "Two artists sharing the mic at a night event"),
+    (39,  100, "SterkOpad artists with the crowd at the barrier"),   # Dec 2026 show
+    (40,  79,  "SterkOpad artist in a branded hoodie with his hands clasped"),
+    (41,  16,  "SterkOpad artists performing under a stage canopy"),
+    (42,  29,  "Black and white shot of an artist in a bucket hat on the mic"),
+    (43,  73,  "An artist at the console in a recording studio"),
+    (44,  21,  "Wide shot of the SterkOpad crew on stage"),
+    (45,  34,  "Black and white shot of an artist performing in a Nike sweater"),
+    (46,  30,  "Two women in the crowd at a SterkOpad event"),
+    (47,  46,  "Two SterkOpad artists performing together at night"),
+    (48,  12,  "Black and white shot of an artist performing outdoors"),
+    (49,  80,  "SterkOpad artist smiling in a branded hoodie and Nike beanie"),
+    (50,  93,  "Two SterkOpad artists on stage under purple light"),   # Dec 2026 show
+    (51,  65,  "An indoor SterkOpad session filmed on a phone"),
+    (52,  28,  "Black and white shot of an artist in sunglasses on the mic"),
+    (53,  72,  "SterkOpad artist performing under green stage light"),
+    (54,  23,  "Close black and white shot of an artist on the mic"),
+    (55,  69,  "SterkOpad artist with his arm raised mid-performance"),
+    (56,  102, "SterkOpad artist performing in a white SterkOpad tee and cap"),   # Dec 2026 show
+    (57,  32,  "Black and white shot of an artist beside a car at night"),
+    (58,  81,  "Portrait of a SterkOpad artist in a branded hoodie and beanie"),
+    (59,  18,  "Two SterkOpad artists on stage at an outdoor show"),
+    (60,  35,  "Black and white shot of an artist in a bucket hat performing"),
+    (61,  56,  "SterkOpad artist outside a house in a white tee"),
+    (62,  20,  "Black and white shot of a performer facing the crowd"),
+    (63,  70,  "The SterkOpad crew at an indoor session"),
+    (64,  24,  "Two artists performing together under an umbrella at night"),
+    (65,  62,  "Wide shot of a SterkOpad indoor performance"),
+    (66,  37,  "Black and white shot of the crowd at a SterkOpad event"),
+    (67,  99,  "Two SterkOpad artists performing side by side on stage"),   # Dec 2026 show
 ]
 
 
