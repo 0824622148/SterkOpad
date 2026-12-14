@@ -82,14 +82,9 @@
 
     <div class="hero-carousel__viewport">
 
-      <!-- Slide 1 — The Bigger They Are (pre-release)
-           Out 14 Dec 2026. Until then the button reads "Pre-Save" and the
-           format line counts down to release; js/main.js swaps both to the
-           standard "Listen Now" / "Single" on the day, so nothing needs
-           editing after launch. The ditto.fm link stays the same either way. -->
+      <!-- Slide 1 — The Bigger They Are (released 14 Dec 2026) -->
       <article class="hero-slide is-active" data-index="0"
-               aria-roledescription="slide" aria-label="1 of 12"
-               data-release-date="2026-12-14">
+               aria-roledescription="slide" aria-label="1 of 12">
         <div class="hero-slide__bg">
           <img src="images/hero/the-bigger-they-are-bg.webp" alt="" aria-hidden="true"
                width="1920" height="1080" fetchpriority="high" />
@@ -98,11 +93,11 @@
           <div class="hero-slide__copy">
             <p class="hero-slide__credit">Wazza OGee</p>
             <h1 class="hero-slide__title"><span>The Bigger They Are</span></h1>
-            <p class="hero-slide__format" data-prerelease-text="New Single &middot; Out 14 Dec">Single</p>
+            <p class="hero-slide__format">Single</p>
             <div class="hero-slide__cta">
               <a href="https://ditto.fm/the-bigger-they-are" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                <span data-prerelease-text="Pre-Save Now">Listen Now</span>
+                <span>Listen Now</span>
               </a>
             </div>
           </div>
@@ -538,10 +533,8 @@
 
       <div class="releases-grid animate-in animate-in--delay-1">
 
-        <!-- Pre-release: the card label and aria-label flip from "Pre-save" to
-             "Listen" on 14 Dec 2026 via data-release-date (js/main.js, section 10). -->
-        <article class="release-card" data-release-date="2026-12-14">
-          <a class="release-card__link" href="https://ditto.fm/the-bigger-they-are" target="_blank" rel="noopener noreferrer" aria-label="Listen to The Bigger They Are" data-prerelease-label="Pre-save The Bigger They Are, out 14 December">
+        <article class="release-card">
+          <a class="release-card__link" href="https://ditto.fm/the-bigger-they-are" target="_blank" rel="noopener noreferrer" aria-label="Listen to The Bigger They Are">
             <div class="release-card__cover">
               <img src="images/releases/the-bigger-they-are.webp" alt="The Bigger They Are — Wazza OGee" width="300" height="300" loading="lazy" />
               <div class="release-card__play" aria-hidden="true">
@@ -550,7 +543,7 @@
             </div>
             <div class="release-card__body">
               <p class="release-card__title">The Bigger They Are</p>
-              <p class="release-card__artist" data-prerelease-text="Wazza OGee · Out 14 Dec">Wazza OGee</p>
+              <p class="release-card__artist">Wazza OGee</p>
             </div>
           </a>
         </article>
