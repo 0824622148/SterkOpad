@@ -66,17 +66,26 @@
      ============================================================ */
   const animatedEls = document.querySelectorAll('.animate-in');
 
+  // Reveal once 12% of an element is on screen. An element several screens
+  // tall can never show 12% of itself at once (the 70-tile media gallery on a
+  // phone peaks around 11%), so it would stay invisible forever. Those reveal
+  // as soon as they enter the viewport instead.
+  const REVEAL_RATIO = 0.12;
+
   if (animatedEls.length > 0 && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
+          if (!entry.isIntersecting) return;
+          const tall = entry.boundingClientRect.height * REVEAL_RATIO >
+                       (entry.rootBounds ? entry.rootBounds.height : window.innerHeight);
+          if (tall || entry.intersectionRatio >= REVEAL_RATIO) {
             entry.target.classList.add('visible');
             observer.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: [0, REVEAL_RATIO], rootMargin: '0px 0px -40px 0px' }
     );
 
     animatedEls.forEach(function (el) {
