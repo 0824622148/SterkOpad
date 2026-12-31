@@ -98,17 +98,18 @@ ARTISTS = [
     },
     {
         # In-house producer rather than a recording artist. Same asset shapes,
-        # but "portrait" here is him at the desk — the shot that says producer.
+        # with the desk shots carrying the hero and the gallery.
         "slug": "fvrrow-otb",
         "src_dir": "Fvrrow Otb",
         # Casual phone/studio snaps — graded to sit with the darker heroes.
         "grade": True,
         "photos": [
             ("WhatsApp Image 2026-07-23 at 4.56.23 PMd.jpeg", 1, ["hero"],     0.30),
-            ("WhatsApp Image 2026-07-23 at 4.56.23 PMf.jpeg", 2, ["portrait"], 0.30),
+            ("WhatsApp Image 2026-07-23 at 4.56.23 PMf.jpeg", 2, [],           0.30),
             ("WhatsApp Image 2026-07-23 at 4.56.24 PMd.jpeg", 3, ["card"],     0.22),
             ("WhatsApp Image 2026-07-23 at 4.56.24 PM.jpeg",  4, [],           0.28),
             ("WhatsApp Image 2026-07-23 at 4.56.24 PMf.jpeg", 5, [],           0.26),
+            ("in house producer.jpeg", 6, ["portrait"], 0.13),
         ],
     },
 ]

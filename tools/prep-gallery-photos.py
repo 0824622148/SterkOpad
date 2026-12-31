@@ -18,7 +18,7 @@ frame is fetched when somebody actually clicks one.
 
 SELECTION
 ---------
-The source folder holds 105 frames and 67 are used, chosen for spread as much as
+The source folder holds 106 frames and 68 are used, chosen for spread as much as
 quality — the raw set is heavily weighted to one performer on the mic at one
 night event, and fifty of those in a row would read as a contact sheet rather
 than a gallery. `sheet` is the frame's number in that original set, kept so a
@@ -42,6 +42,10 @@ The sort that produces `sheet` is alphabetical over the source filenames, and
 the WhatsApp names carry the date, so a later drop lands after the existing
 frames and the numbers above it stay put. A drop dated *earlier* than the ones
 already here would renumber everything, and this list would have to be redone.
+
+Frame 106 is the in-house producer, Fvrrow Otb, supplied 31 December 2026. Its
+file is not a WhatsApp name; lowercase "in house..." sorts after all of those,
+so any further WhatsApp drop will land before it and move it off 106.
 
 ORDER
 -----
@@ -140,6 +144,8 @@ FOCUS = {
     84: 0.14,
     86: 0.18,
     104: 0.10,
+
+    106: 0.13,  # tall 724x1600 frame, bucket hat near the top
 }
 
 # (order in the grid, frame number in the source set, alt text)
@@ -211,6 +217,7 @@ PHOTOS = [
     (65,  62,  "Wide shot of a SterkOpad indoor performance"),
     (66,  37,  "Black and white shot of the crowd at a SterkOpad event"),
     (67,  99,  "Two SterkOpad artists performing side by side on stage"),   # Dec 2026 show
+    (68,  106, "Fvrrow Otb, SterkOpad in-house producer, in a bucket hat outdoors"),
 ]
 
 
